@@ -8,9 +8,9 @@
   ],
   "desc": "Programming font combining Commit Mono, BIZ UD Gothic and Nerd Fonts",
   "homepage": "https://github.com/hajikelu/staged-mono",
-  "url": "https://github.com/hajikelu/staged-mono/releases/download/v1.0.4+hajikelu.1/StagedMonoNFConsole.zip",
+  "url": "https://github.com/hajikelu/staged-mono/releases/download/v1.0.4+hajikelu.2/StagedMonoNFConsole.zip",
   "url_specs": {},
-  "version": "1.0.4+hajikelu.1",
+  "version": "1.0.4+hajikelu.2",
   "autobump": true,
   "no_autobump_message": null,
   "skip_livecheck": false,
@@ -21,7 +21,7 @@
   "pinned": false,
   "pinned_version": null,
   "outdated": false,
-  "sha256": "6847dfb71f40249ceeb803621e52264227ed9d1726808f02e4b12fe098afb73e",
+  "sha256": "faeb4d59f54f6026366ffd97b2b2e01d8d8c701e14dbe36eb427aed93de4f044",
   "artifacts": [
     {
       "font": [
@@ -66,6 +66,6 @@
   "languages": [],
   "ruby_source_path": "Casks/font-staged-mono-nf.rb",
   "ruby_source_checksum": {
-    "sha256": "dbf208ee45e18565185a6621f39a46ec51cda70b561aae42649948b8aef0a653"
+    "sha256": "1ad6ed1a6355b4d6e7c30e2200bba97df913135e9fed4dbbbdab598060682c84"
   }
 }
