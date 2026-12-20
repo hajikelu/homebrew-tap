@@ -1,0 +1,71 @@
+{
+  "token": "font-staged-mono-nf",
+  "full_token": "hajikelu/tap/font-staged-mono-nf",
+  "old_tokens": [],
+  "tap": "hajikelu/tap",
+  "name": [
+    "Staged Mono NF"
+  ],
+  "desc": "Programming font combining Commit Mono, BIZ UD Gothic and Nerd Fonts",
+  "homepage": "https://github.com/hajikelu/staged-mono",
+  "url": "https://github.com/hajikelu/staged-mono/releases/download/v1.0.4+hajikelu.1/StagedMonoNFConsole.zip",
+  "url_specs": {},
+  "version": "1.0.4+hajikelu.1",
+  "autobump": true,
+  "no_autobump_message": null,
+  "skip_livecheck": false,
+  "installed": null,
+  "installed_time": null,
+  "bundle_version": null,
+  "bundle_short_version": null,
+  "pinned": false,
+  "pinned_version": null,
+  "outdated": false,
+  "sha256": "6847dfb71f40249ceeb803621e52264227ed9d1726808f02e4b12fe098afb73e",
+  "artifacts": [
+    {
+      "font": [
+        "StagedMonoNFConsole-Bold.ttf"
+      ]
+    },
+    {
+      "font": [
+        "StagedMonoNFConsole-BoldItalic.ttf"
+      ]
+    },
+    {
+      "font": [
+        "StagedMonoNFConsole-Italic.ttf"
+      ]
+    },
+    {
+      "font": [
+        "StagedMonoNFConsole-Regular.ttf"
+      ]
+    }
+  ],
+  "caveats": null,
+  "caveats_rosetta": null,
+  "depends_on": {},
+  "conflicts_with": null,
+  "container": null,
+  "rename": [],
+  "auto_updates": null,
+  "deprecated": false,
+  "deprecation_date": null,
+  "deprecation_reason": null,
+  "deprecation_replacement_formula": null,
+  "deprecation_replacement_cask": null,
+  "deprecate_args": null,
+  "disabled": false,
+  "disable_date": null,
+  "disable_reason": null,
+  "disable_replacement_formula": null,
+  "disable_replacement_cask": null,
+  "disable_args": null,
+  "languages": [],
+  "ruby_source_path": "Casks/font-staged-mono-nf.rb",
+  "ruby_source_checksum": {
+    "sha256": "dbf208ee45e18565185a6621f39a46ec51cda70b561aae42649948b8aef0a653"
+  }
+}

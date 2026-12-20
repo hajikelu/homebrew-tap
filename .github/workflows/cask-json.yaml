@@ -1,0 +1,30 @@
+# Generates api/cask/<token>.json so mise can read casks without running Ruby
+name: cask-json
+on:
+  push:
+    branches: [main]
+    paths: ["Casks/*.rb", ".github/workflows/cask-json.yaml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  gen:
+    runs-on: macos-latest
+    defaults:
+      run:
+        shell: bash  # enables pipefail so a brew error fails the job
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          brew tap hajikelu/tap "$GITHUB_WORKSPACE"
+          brew trust hajikelu/tap
+          mkdir -p api/cask
+          for f in Casks/*.rb; do
+            t=$(basename "$f" .rb)
+            brew info --cask --json=v2 "hajikelu/tap/$t" | jq '.casks[0] | del(.artifacts[].target, .tap_git_head)' > "api/cask/$t.json"
+          done
+      - run: |
+          git add api/cask
+          git diff --cached --quiet && exit 0
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "chore: regenerate cask JSON"
+          git push
