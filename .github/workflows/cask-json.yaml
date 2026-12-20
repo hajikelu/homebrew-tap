@@ -26,5 +26,5 @@ jobs:
       - run: |
           git add api/cask
           git diff --cached --quiet && exit 0
-          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "chore: regenerate cask JSON"
+          git -c "user.name=github-actions[bot]" -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "chore: regenerate cask JSON"
           git push
