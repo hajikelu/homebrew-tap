@@ -1,6 +1,6 @@
 cask "font-staged-mono-nf" do
-  version "1.0.4+hajikelu.1"
-  sha256 "6847dfb71f40249ceeb803621e52264227ed9d1726808f02e4b12fe098afb73e"
+  version "1.0.4+hajikelu.2"
+  sha256 "faeb4d59f54f6026366ffd97b2b2e01d8d8c701e14dbe36eb427aed93de4f044"
 
   url "https://github.com/hajikelu/staged-mono/releases/download/v#{version}/StagedMonoNFConsole.zip"
   name "Staged Mono NF"
